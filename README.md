@@ -1,5 +1,3 @@
-# AgriEdge-Order-Management-System
-Salesforce-based Agriculture Order Management System
 # 🌾 AgriEdge – Salesforce-Driven Order Management System
 
 A Salesforce-based Order Management System designed for **AgriEdge Or-Mange Ltd.** to streamline agricultural customer orders, order processing, payment tracking, inventory monitoring and shipment management.
