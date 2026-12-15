@@ -176,19 +176,40 @@ The following functionality was tested or verified:
 
 ## 📸 Project Screenshots
 
-Screenshots of the Salesforce implementation will be maintained in the `screenshots/` directory.
+Screenshots of the Salesforce implementation are organized by feature.
 
-Suggested categories:
+### 1. Salesforce Application
+- [Application Overview](screenshots/application/AgriEdge_Application_Order_List.webp)
 
-- Salesforce Application
-- Custom Objects and Relationships
-- Order Management
-- Inventory Monitoring
-- Apex Classes and Triggers
-- Process Builder and Flow
-- Reports and Dashboard
-- Apex Test Results
+### 2. Data Model and Custom Objects
+- [Custom Objects](screenshots/data-model/Object_Manager_Custom_Objects.webp)
+- [Schema Builder and Relationships](screenshots/data-model/Schema_Builder_Relationships.webp)
+- [Order Object Details](screenshots/data-model/AgriEdge_Order_Object_Details.webp)
+- [Order Fields](screenshots/data-model/AgriEdge_Order_Fields.webp)
+- [Inventory Object](screenshots/data-model/AgriEdge_Inventory_Object.webp)
+- [Shipment Object](screenshots/data-model/AgriEdge_Shipment_Object.webp)
 
+### 3. Order Management
+- [ORD-0005 Order Details](screenshots/orders/Order_ORD-0005_Details.webp)
+- [OrderItem Details](screenshots/orders/OrderItem_ORD-0005_Test_Item.webp)
+- [Shipment ASH-0004](screenshots/orders/Shipment_ASH-0004_Details.webp)
+- [Order Related Records](screenshots/orders/Order_ORD-0005_Related_Records.webp)
+
+### 4. Automation and Apex
+- [Inventory Records](screenshots/automation/Inventory_Records_List.webp)
+- [AIN-0001 Inventory Details](screenshots/automation/Inventory_AIN-0001_Details.webp)
+- [AIN-0002 Restock Alert](screenshots/automation/Inventory_AIN-0002_Restock_Alert.webp)
+- [Scheduled Inventory Monitoring Flow](screenshots/automation/Scheduled_Inventory_Monitoring_Flow.webp)
+- [Order Task](screenshots/automation/New_Order_Created_Task.webp)
+- [Apex Classes](screenshots/automation/Apex_Classes_List.webp)
+- [Apex Triggers](screenshots/automation/Apex_Triggers_List.webp)
+- [Apex Code Coverage](screenshots/automation/Apex_Code_Coverage_80_Percent.webp)
+
+### 5. Reports and Dashboard
+- [Order Status Report](screenshots/reports-dashboard/AgriEdge_Order_Status_Report.webp)
+- [Payment Status Report](screenshots/reports-dashboard/AgriEdge_Payment_Status_Report.webp)
+- [Inventory Stock Monitoring Report](screenshots/reports-dashboard/AgriEdge_Inventory_Stock_Monitoring_Report.webp)
+- [Management Dashboard](screenshots/reports-dashboard/AgriEdge_Management_Dashboard.webp)
 ## 📁 Repository Structure
 
 ```text
