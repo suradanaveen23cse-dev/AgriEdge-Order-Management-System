@@ -235,7 +235,6 @@ The following capabilities are planned for future development:
 - Advanced shipment tracking and notifications.
 - Additional management analytics.
 
-**Note:** Automatic inventory deduction has not been implemented or verified. The first scheduled inventory Flow execution is also pending verification.
 
 ## 👨‍💻 Author
 
